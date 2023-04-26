@@ -9,6 +9,7 @@ For each card, perform the following steps:
 5. Update the memory state based on the rating, elapsed days, and the card's memory state.
 6. Upon reaching the latest review log, calculate the interval according to stability and requested retention.
 7. Reschedule the interval and due of the card.
+8. Store the memory state in the custom data field of the card.
 
 Meanwhile, there are many corner cases left to process.
 
